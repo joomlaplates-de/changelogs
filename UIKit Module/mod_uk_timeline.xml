@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_timeline" name="JP Timeline" currentVersion="2.7" viewId="mod_uk_timeline" viewName="JP Timeline">
+<changelogs id="mod_uk_timeline" name="JP Timeline" currentVersion="2.8" viewId="mod_uk_timeline" viewName="JP Timeline">
+  <changelog date="2026-11-30">
+    <element>mod_uk_timeline</element>
+    <type>module</type>
+    <version>2.8</version>
+    <addition>
+      <item><![CDATA[DE: Fünf zusätzliche Timeline-Designs ergänzt; die bisherige Darstellung bleibt als Standard erhalten. Alle Designs verwenden dieselben Inhalte und Moduleinstellungen.]]></item>
+      <item><![CDATA[EN: Added five timeline designs alongside the existing default layout. All designs share the same entries and module settings.]]></item>
+      <item><![CDATA[DE: Optionales Font-Awesome-Icon pro Eintrag für Design 4 und 5; ohne eigenes Icon erscheint eine Uhr. Bereits geladene Icons werden ohne zusätzliche externe Bibliothek verwendet.]]></item>
+      <item><![CDATA[EN: Added optional per-entry Font Awesome icons for designs 4 and 5, defaulting to a clock. Uses existing icons without loading another external library.]]></item>
+      <item><![CDATA[DE: Farbauswahl mit Deckkraftregler und sichere Ausgabe für RGB-, RGBA- und Hex-Farben mit Transparenz ergänzt. Ein leerer Box-Hintergrund ist transparent.]]></item>
+      <item><![CDATA[EN: Added opacity controls and validated RGB, RGBA and alpha-hex color output. An empty box background is transparent.]]></item>
+    </addition>
+    <change>
+      <item><![CDATA[DE: Zusätzliche Designs mit rahmenlosen Inhaltsboxen und getrennten, bei Bedarf geladenen CSS-Dateien umgesetzt. Mehrere Designs können gemeinsam auf einer Seite verwendet werden.]]></item>
+      <item><![CDATA[EN: Additional designs use borderless content cards and separate CSS files loaded on demand. Different designs can coexist on one page.]]></item>
+      <item><![CDATA[DE: Standarddarstellung übernimmt Textgröße, Zeilenhöhe und Überschriftengewicht vom Template anstelle fester 14-px-Textgrößen und erzwungener Fettschrift.]]></item>
+      <item><![CDATA[EN: The default layout inherits body text size, line height and heading weight from the template instead of forcing 14px text and bold headings.]]></item>
+    </change>
+    <fix>
+      <item><![CDATA[DE: Bei vollständig transparenten Inhaltsboxen wird auch der Boxschatten entfernt, damit keine graue Boxkontur sichtbar bleibt.]]></item>
+      <item><![CDATA[EN: Fully transparent content cards no longer retain a shadow silhouette.]]></item>
+    </fix>
+  </changelog>
   <changelog date="2026-11-27">
     <element>mod_uk_timeline</element>
     <type>module</type>
