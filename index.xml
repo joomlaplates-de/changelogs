@@ -72,7 +72,7 @@
   <view id="mod_uk_stripes" name="JP Stripes" type="module" version="2.6" file="UIKit Module/mod_uk_stripes.xml">
     <product id="mod_uk_stripes"/>
   </view>
-  <view id="mod_uk_switcher" name="JP Switcher" type="module" version="2.6" file="UIKit Module/mod_uk_switcher.xml">
+  <view id="mod_uk_switcher" name="JP Switcher" type="module" version="2.7" file="UIKit Module/mod_uk_switcher.xml">
     <product id="mod_uk_switcher"/>
   </view>
   <view id="mod_uk_timeline" name="JP Timeline" type="module" version="2.8" file="UIKit Module/mod_uk_timeline.xml">

@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_switcher" name="JP Switcher" currentVersion="2.6" viewId="mod_uk_switcher" viewName="JP Switcher">
+<changelogs id="mod_uk_switcher" name="JP Switcher" currentVersion="2.7" viewId="mod_uk_switcher" viewName="JP Switcher">
+  <changelog date="2026-12-10">
+    <element>mod_uk_switcher</element>
+    <type>module</type>
+    <version>2.7</version>
+    <addition>
+      <item><![CDATA[DE: Eigenes Feld für den individuellen Bild-Alt-Text bei jedem Switcher-Element ergänzt.
+EN: Added an individual image alt-text field to every switcher item.]]></item>
+    </addition>
+    <fix>
+      <item><![CDATA[DE: Bei bestehenden Einträgen ohne gespeichertes Alt-Text-Feld bleibt der Titel als alternativer Bildtext erhalten. Ein ausdrücklich leer gespeichertes Feld bleibt für dekorative Bilder leer.
+EN: Existing items without a saved alt-text field retain the title as alternative image text. An explicitly empty saved field stays empty for decorative images.]]></item>
+      <item><![CDATA[DE: Alt-Texte werden jetzt sowohl in der normalen Bildanzeige als auch in der UIkit-Lightbox ausgegeben.
+EN: Alt text is now output in both the regular image view and the UIkit lightbox.]]></item>
+      <item><![CDATA[DE: CSS-Selektoren auf .mod_uk_switcher begrenzt, damit andere UIkit-Komponenten nicht unbeabsichtigt beeinflusst werden.
+EN: Scoped CSS selectors to .mod_uk_switcher to prevent unintended effects on other UIkit components.]]></item>
+    </fix>
+    <remove>
+      <item><![CDATA[DE: Die globale Überschreibung von uk-slider-container-offset entfernt, da sie auch Komponenten außerhalb dieses Moduls beeinflussen konnte.
+EN: Removed the global uk-slider-container-offset override because it could affect components outside this module.]]></item>
+    </remove>
+  </changelog>
   <changelog>
     <element>mod_uk_switcher</element>
     <type>module</type>
