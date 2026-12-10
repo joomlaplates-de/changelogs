@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="plg_system_uikit4" name="UIkit Framework Plugin" currentVersion="4.0.17" viewId="plg_system_uikit4" viewName="UIkit Framework Plugin">
+<changelogs id="plg_system_uikit4" name="UIkit Framework Plugin" currentVersion="4.0.18" viewId="plg_system_uikit4" viewName="UIkit Framework Plugin">
+  <changelog date="2026-12-10">
+    <element>uikit4</element>
+    <type>plugin</type>
+    <version>4.0.18</version>
+    <folder>system</folder>
+    <change>
+      <item><![CDATA[DE: Joomla-Plugin 4.0.18 bündelt UIkit von YOOtheme in Version 3.25.32. CSS, JavaScript und Icons verwenden jetzt denselben Bibliotheksstand.]]></item>
+      <item><![CDATA[EN: Joomla plugin 4.0.18 bundles YOOtheme UIkit 3.25.32. CSS, JavaScript and icons now use the same library version.]]></item>
+    </change>
+    <fix>
+      <item><![CDATA[DE: Joomla-Einbindung: Asset-Versionierung für den Browsercache und Ladeabhängigkeit der UIkit-Icons korrigiert.]]></item>
+      <item><![CDATA[EN: Joomla integration: corrected browser-cache asset versioning and the UIkit icons loading dependency.]]></item>
+    </fix>
+    <note>
+      <item><![CDATA[DE: Übernommene UIkit-Korrekturen: Parallax-Hintergrundposition und Cover-Abmessungen; erster Hover bei Drop; SVG-Alternativtexte und Breadcrumb-Barrierefreiheit; Tastatur- und Swipe-Verhalten sowie Zuverlässigkeit von Modal, Slider und weiteren Komponenten.]]></item>
+      <item><![CDATA[EN: Included UIkit fixes cover Parallax background positioning and Cover sizing; initial Drop hover; SVG alternative text and Breadcrumb accessibility; keyboard/swipe behavior and reliability of Modal, Slider and other components.]]></item>
+      <item><![CDATA[DE: UIkit-Upstream-Veröffentlichung: 07.12.2026. Vollständige Bibliothekshistorie: https://getuikit.com/changelog. Plugin- und Bibliotheksversion sind getrennte Versionsnummern.]]></item>
+      <item><![CDATA[EN: UIkit upstream release: 2026-12-07. Full library history: https://getuikit.com/changelog. Plugin and library versions are independent.]]></item>
+    </note>
+  </changelog>
   <changelog>
     <element>uikit4</element>
     <type>plugin</type>
