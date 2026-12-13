@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_grid" name="JP Grid" currentVersion="2.7" viewId="mod_uk_grid" viewName="JP Grid">
+<changelogs id="mod_uk_grid" name="JP Grid" currentVersion="2.8" viewId="mod_uk_grid" viewName="JP Grid">
+  <changelog date="2026-12-13">
+    <element>mod_uk_grid</element>
+    <type>module</type>
+    <version>2.8</version>
+    <fix>
+      <item><![CDATA[DE: Sichtbarkeitssteuerung im Bereich Elemente korrigiert: Bild und Tags werden bei Verbergen ausgeblendet. Auch Bild-Link, Mouseover-Text und Link-Ziel folgen dieser Einstellung und erscheinen nur bei Anzeigen und ausgewählter Bildverlinkung.
+EN: Fixed the Elements subform visibility: image and tags are hidden when Hide is selected. Image-link URL, tooltip and target also follow this setting and appear only when Show and image linking are selected.]]></item>
+    </fix>
+    <change>
+      <item><![CDATA[DE: Die Beschriftung der Anzeigeoption ist jetzt übersetzbar und auf Deutsch verfügbar.
+EN: Added the translatable label “Show and hide items for a better overview” with a German translation.]]></item>
+    </change>
+  </changelog>
   <changelog date="2026-11-22">
     <element>mod_uk_grid</element>
     <type>module</type>
