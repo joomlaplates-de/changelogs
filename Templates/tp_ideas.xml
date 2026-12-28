@@ -10,6 +10,6 @@
     <element>tp_ideas</element>
     <type>template</type>
     <version>2.6</version>
-    <new><item>Initial release of the Ideas template.</item></new>
+    <addition><item>Initial release of the Ideas template.</item></addition>
   </changelog>
 </changelogs>
