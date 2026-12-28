@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_pricetable" name="JP Pricetable" currentVersion="2.7" viewId="mod_uk_pricetable" viewName="JP Pricetable">
+<changelogs id="mod_uk_pricetable" name="JP Pricetable" currentVersion="2.8" viewId="mod_uk_pricetable" viewName="JP Pricetable">
+  <changelog date="2026-12-28">
+    <element>mod_uk_pricetable</element>
+    <type>module</type>
+    <version>2.8</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_uk_pricetable</element>
     <type>module</type>

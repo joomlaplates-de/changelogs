@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_article_grid" name="JP Article Grid" currentVersion="2.7" viewId="mod_article_grid" viewName="JP Article Grid">
+<changelogs id="mod_article_grid" name="JP Article Grid" currentVersion="2.8" viewId="mod_article_grid" viewName="JP Article Grid">
+  <changelog date="2026-12-28">
+    <element>mod_article_grid</element>
+    <type>module</type>
+    <version>2.8</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2026-04-20">
     <element>mod_article_grid</element>
     <type>module</type>

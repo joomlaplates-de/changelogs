@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_article_slider" name="JP Article Slider" currentVersion="2.7" viewId="mod_article_slider" viewName="JP Article Slider">
+<changelogs id="mod_article_slider" name="JP Article Slider" currentVersion="2.8" viewId="mod_article_slider" viewName="JP Article Slider">
+  <changelog date="2026-12-28">
+    <element>mod_article_slider</element>
+    <type>module</type>
+    <version>2.8</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2026-04-20">
     <element>mod_article_slider</element>
     <type>module</type>

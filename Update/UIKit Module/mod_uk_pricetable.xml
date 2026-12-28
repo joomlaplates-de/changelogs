@@ -4,7 +4,8 @@
     <name>JP Pricetable</name>
     <element>mod_uk_pricetable</element>
     <type>module</type>
-    <version>2.7</version>
+    <version>2.8</version>
+    <security>0</security>
     <infourl title="JP Pricetable">https://www.joomlaplates.de</infourl>
     <downloads>
       <downloadurl type="full" format="zip">https://www.joomlaplates.de/zip/</downloadurl>

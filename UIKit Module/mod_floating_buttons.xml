@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_floating_buttons" name="JP Floating Buttons" currentVersion="2.7" viewId="mod_floating_buttons" viewName="JP Floating Buttons">
+<changelogs id="mod_floating_buttons" name="JP Floating Buttons" currentVersion="2.8" viewId="mod_floating_buttons" viewName="JP Floating Buttons">
+  <changelog date="2026-12-28">
+    <element>mod_floating_buttons</element>
+    <type>module</type>
+    <version>2.8</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_floating_buttons</element>
     <type>module</type>

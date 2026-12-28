@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="plg_system_uikit4" name="UIkit Framework Plugin" currentVersion="4.0.18" viewId="plg_system_uikit4" viewName="UIkit Framework Plugin">
+<changelogs id="plg_system_uikit4" name="UIkit Framework Plugin" currentVersion="4.0.19" viewId="plg_system_uikit4" viewName="UIkit Framework Plugin">
+  <changelog date="2026-12-28">
+    <element>uikit4</element>
+    <type>plugin</type>
+    <version>4.0.19</version>
+    <folder>system</folder>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2026-12-10">
     <element>uikit4</element>
     <type>plugin</type>

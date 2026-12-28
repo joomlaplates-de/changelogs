@@ -14,7 +14,8 @@
             ]]></description>
     <element>uikit4</element>
     <type>plugin</type>
-    <version>4.0.18</version>
+    <version>4.0.19</version>
+    <security>0</security>
     <infourl title="UIkit Framework Plugin">https://www.joomlaplates.de/uikit-3-dokumentation/uikit-3-plugin.html</infourl>
     <downloads>
       <downloadurl type="full" format="zip">https://www.joomlaplates.de/zip/</downloadurl>

@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_timeline" name="JP Timeline" currentVersion="2.8" viewId="mod_uk_timeline" viewName="JP Timeline">
+<changelogs id="mod_uk_timeline" name="JP Timeline" currentVersion="2.9" viewId="mod_uk_timeline" viewName="JP Timeline">
+  <changelog date="2026-12-28">
+    <element>mod_uk_timeline</element>
+    <type>module</type>
+    <version>2.9</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2026-11-30">
     <element>mod_uk_timeline</element>
     <type>module</type>

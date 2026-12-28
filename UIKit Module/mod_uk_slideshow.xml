@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_slideshow" name="JP Slideshow" currentVersion="2.5" viewId="mod_uk_slideshow" viewName="JP Slideshow">
+<changelogs id="mod_uk_slideshow" name="JP Slideshow" currentVersion="2.6" viewId="mod_uk_slideshow" viewName="JP Slideshow">
+  <changelog date="2026-12-28">
+    <element>mod_uk_slideshow</element>
+    <type>module</type>
+    <version>2.6</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2025-02-02">
     <element>mod_uk_slideshow</element>
     <type>module</type>

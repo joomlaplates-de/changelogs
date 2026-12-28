@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_shape_divider" name="JP Shape Divider" currentVersion="2.5" viewId="mod_shape_divider" viewName="JP Shape Divider">
+<changelogs id="mod_shape_divider" name="JP Shape Divider" currentVersion="2.6" viewId="mod_shape_divider" viewName="JP Shape Divider">
+  <changelog date="2026-12-28">
+    <element>mod_shape_divider</element>
+    <type>module</type>
+    <version>2.6</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_shape_divider</element>
     <type>module</type>

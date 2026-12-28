@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_typewriter" name="JP Typewriter" currentVersion="2.6" viewId="mod_uk_typewriter" viewName="JP Typewriter">
+<changelogs id="mod_uk_typewriter" name="JP Typewriter" currentVersion="2.7" viewId="mod_uk_typewriter" viewName="JP Typewriter">
+  <changelog date="2026-12-28">
+    <element>mod_uk_typewriter</element>
+    <type>module</type>
+    <version>2.7</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_uk_typewriter</element>
     <type>module</type>

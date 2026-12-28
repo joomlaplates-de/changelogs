@@ -1,5 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="tp_drive" name="Drive" currentVersion="2.8" viewId="templates_tp_drive" viewName="Drive">
+<changelogs id="tp_drive" name="Drive" currentVersion="2.9" viewId="templates_tp_drive" viewName="Drive">
+  <changelog date="2026-12-28">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.9</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
+  <changelog date="2026-11-27">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.8.5</version>
+    <change>
+      <item><![CDATA[Standalone template package includes the current saved Astroid settings and all template media JSON files. The saved settings are also provided as portable defaults for newly assigned template style IDs.]]></item>
+    </change>
+  </changelog>
+  <changelog date="2026-11-27">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.8.4</version>
+    <change>
+      <item><![CDATA[Changed header and footer branding from KURVE to Drive.]]></item>
+    </change>
+  </changelog>
+  <changelog date="2026-11-27">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.8.3</version>
+    <change>
+      <item><![CDATA[Removed the slideshow animation pause/resume button and its unused styles and event handler. Reduced-motion support remains active.]]></item>
+    </change>
+  </changelog>
+  <changelog date="2026-11-27">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.8.2</version>
+    <fix>
+      <item><![CDATA[Moved the slideshow animation pause/resume button to the left so the angled marquee no longer obscures it.]]></item>
+    </fix>
+  </changelog>
+  <changelog date="2026-11-27">
+    <element>tp_drive</element>
+    <type>template</type>
+    <version>2.8.1</version>
+    <fix>
+      <item><![CDATA[Reduced empty space below hero content on XL screens (1200px and wider), using the module's configured minimum height. Smaller screens retain their previous slideshow height.]]></item>
+    </fix>
+  </changelog>
   <changelog date="2026-11-27">
     <element>tp_drive</element>
     <type>template</type>

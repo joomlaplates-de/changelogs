@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_skills" name="JP Skills" currentVersion="2.5" viewId="mod_uk_skills" viewName="JP Skills">
+<changelogs id="mod_uk_skills" name="JP Skills" currentVersion="2.6" viewId="mod_uk_skills" viewName="JP Skills">
+  <changelog date="2026-12-28">
+    <element>mod_uk_skills</element>
+    <type>module</type>
+    <version>2.6</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_uk_skills</element>
     <type>module</type>

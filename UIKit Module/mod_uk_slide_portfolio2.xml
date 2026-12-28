@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="mod_uk_slide_portfolio2" name="JP Slide Portfolio2" currentVersion="2.5" viewId="mod_uk_slide_portfolio2" viewName="JP Slide Portfolio2">
+<changelogs id="mod_uk_slide_portfolio2" name="JP Slide Portfolio2" currentVersion="2.6" viewId="mod_uk_slide_portfolio2" viewName="JP Slide Portfolio2">
+  <changelog date="2026-12-28">
+    <element>mod_uk_slide_portfolio2</element>
+    <type>module</type>
+    <version>2.6</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog>
     <element>mod_uk_slide_portfolio2</element>
     <type>module</type>

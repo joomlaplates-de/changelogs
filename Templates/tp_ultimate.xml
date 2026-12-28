@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<changelogs id="tp_ultimate" name="Ultimate" currentVersion="2.8" viewId="templates" viewName="Templates">
+<changelogs id="tp_ultimate" name="Ultimate" currentVersion="2.9" viewId="templates" viewName="Templates">
+  <changelog date="2026-12-28">
+    <element>tp_ultimate</element>
+    <type>template</type>
+    <version>2.9</version>
+    <addition>
+      <item>Added a standardized security policy and vulnerability reporting information.</item>
+    </addition>
+  </changelog>
   <changelog date="2026-11-03">
     <element>tp_ultimate</element>
     <type>template</type>
