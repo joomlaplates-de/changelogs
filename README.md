@@ -1,6 +1,6 @@
 # Joomlaplates Changelogs
 
-Hier finden Sie die Versionshinweise zu den Joomla-Templates, UIKit-Modulen und dem UIKit-Plugin von **Joomlaplates**. Die XML-Dateien dokumentieren neue Funktionen, Verbesserungen und Fehlerbehebungen der jeweiligen Versionen.
+Hier finden Sie die Versionshinweise zu den Joomla-Templates, Komponenten, UIKit-Modulen und dem UIKit-Plugin von **Joomlaplates**. Die XML-Dateien dokumentieren neue Funktionen, Verbesserungen und Fehlerbehebungen der jeweiligen Versionen.
 
 ## Changelogs ansehen
 
@@ -9,6 +9,7 @@ Die Dateien sind nach Produktgruppe sortiert:
 | Produktgruppe | Changelogs öffnen |
 |---|---|
 | Joomla-Templates | [Templates](Templates/) |
+| Komponenten | [Components](Components/) |
 | UIKit-Module | [UIKit Module](UIKit%20Module/) |
 | UIKit-Framework-Plugin | [UIKit Plugin](UIKit%20Plugin/) |
 
@@ -47,6 +48,7 @@ Unter [Update/](Update/) liegen die Joomla-Update-Feeds, getrennt von den
 Changelog-Dateien:
 
 - [Templates](Update/Templates/)
+- [Komponenten](Update/Components/)
 - [UIKit Module](Update/UIKit%20Module/)
 - [UIKit Plugin](Update/UIKit%20Plugin/)
 
@@ -55,3 +57,7 @@ Die Feeds enthalten Versionsinformationen und Links zur jeweiligen Historie.
 Kostenpflichtige Pakete werden weiterhin im Kundenkonto heruntergeladen und
 manuell installiert. Die Downloadadresse `/zip/` führt bewusst zur entsprechenden
 Hinweisseite. Produkt-ZIPs sind nicht Teil dieses öffentlichen Repositorys.
+
+Der [JP PageBuilder](Components/jp-pagebuilder.xml) prüft seine [Versionsinformation](Update/Components/jp-pagebuilder.xml) selbst. Ältere Installationen erhalten weiterhin Hinweise über die bisherige Adresse. Das Installationspaket bleibt im Kundenbereich.
+
+Sicherheitsprobleme bitte vertraulich nach unserer [Security Policy](SECURITY.md) melden.

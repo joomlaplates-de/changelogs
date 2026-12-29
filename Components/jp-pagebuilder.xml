@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs id="pkg_jppagebuilder" name="JP PageBuilder" currentVersion="0.24.3" viewId="components_jp_pagebuilder" viewName="JP PageBuilder">
+  <changelog date="2026-12-29">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.3</version>
+    <fix>
+      <item>Fixed database collation compatibility issues between MySQL and MariaDB that could prevent website restoration using Akeeba Backup.</item>
+    </fix>
+  </changelog>
+  <changelog date="2026-11-03">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.2</version>
+    <change>
+      <item>Handbuch öffnet direkt im Browser: Der Link „Handbuch (PDF)“ öffnet das PDF jetzt ohne GitHub-Oberfläche im PDF-Betrachter des Browsers. Zusätzlich gibt es das Handbuch online zum Lesen: https://joomlaplates-de.github.io/pagebuilder-updates/</item>
+    </change>
+  </changelog>
+  <changelog date="2026-11-03">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.1</version>
+    <change>
+      <item>Handbuch auf GitHub: Der Link „Handbuch (PDF)“ auf der Startseite öffnet das Handbuch im öffentlichen GitHub-Repository (joomlaplates-de/pagebuilder-updates). Dort ist immer die neueste Fassung zum Ansehen und Herunterladen. Handbuch, Forum und Changelog öffnen sich in einem neuen Fenster.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-11-03">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.0</version>
+    <change>
+      <item>Hilfe &amp; Infos auf der Startseite: Statt des Lizenz-Platzhalters zeigt die Startseite der Komponente jetzt Links zum Handbuch (PDF), zum Support-Forum und zu diesem Changelog.</item>
+      <item>Hinweis „Neue Version …“: Der grüne Hinweis führt direkt zum Download im Kundenbereich.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-26">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.24</version>
+    <change>
+      <item>Cookie-Banner und Popups blockieren den Builder nicht mehr: In der Builder-Vorschau werden Cookie-Banner und andere Overlays jedes Herstellers automatisch ausgeblendet. Auf der Website bleiben sie unverändert.</item>
+      <item>Ursache: Die Vorschau entfernt aus Sicherheitsgründen alle Skripte der Seite. Banner ließen sich dort deshalb nicht wegklicken. Erkannt werden fixierte Ebenen, die nicht zum Layout gehören; bekannte Banner (reDim CookieHint, Astroid, Cookiebot, Complianz, Borlabs, Usercentrics, OneTrust, Klaro) entfernt schon der Server.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-25">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.23</version>
+    <change>
+      <item>Versions-Info automatisch veröffentlicht: Der Hinweis „Neue Version …“ liest jetzt eine öffentliche Datei auf GitHub (joomlaplates-de/pagebuilder-updates). Sie wird bei jedem Release automatisch aktualisiert, ein Hochladen von Hand ist nicht mehr nötig.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-25">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.22</version>
+    <change>
+      <item>Hinweis auf neue Versionen: Neben der Versionsnummer im Builder und auf der Startseite der Komponente erscheint ein grüner Hinweis „Neue Version …“ mit Link zum Kundenbereich. Die Prüfung läuft höchstens einmal am Tag.</item>
+      <item>Der automatische Joomla-Update-Server ist entfernt (kostenpflichtige Erweiterung, Updates werden manuell installiert). Bereits eingetragene Update-Quellen werden beim Installieren gelöscht.</item>
+      <item>Die Versions-Info (jppagebuilder.xml) enthält nur noch Version, Kurzbeschreibung und Link zum Kundenbereich.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-25">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.21</version>
+    <change>
+      <item>Builder bei „Website offline“: Die Vorschau zeigt jetzt die echte Seite, auch wenn Joomla offline geschaltet ist. Freigegeben wird nur der signierte Vorschau-Abruf und nur für Benutzer mit dem Recht „Offline-Zugang“. Besucher sehen weiter die Offline-Seite.</item>
+      <item>Fehlt das Recht, erscheint im Builder eine klare Meldung statt einer weißen Vorschau.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-25">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.20</version>
+    <change>
+      <item>Termine: dezentere Farben. Nur der Aktions-Button nutzt die Primärfarbe. Datum, Symbole, Kalender-Einträge und die Ansichts-Schalter sind neutral, „Heute“ ist dunkel hervorgehoben.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-25">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.19</version>
+    <change>
+      <item>Termine: neue Option „Ansicht für Besucher“. Mit „Besucher können wechseln“ gibt es im Frontend einen Umschalter Liste / Kacheln / Monat / Tag. Die gewählte Ansicht wird im Browser gemerkt.</item>
+      <item>Neue Tagesansicht mit Vor/Zurück und „Heute“. Ein Klick auf einen Tag im Monatskalender öffnet diesen Tag.</item>
+      <item>Für Handys optimierte Umschalt- und Tagesleiste.</item>
+    </change>
+  </changelog>
+  <changelog date="2026-10-24">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.18</version>
+    <change>
+      <item>Update-Server: Joomla findet neue Versionen automatisch (https://pagebuilder.joomlaplates.net/updates/jppagebuilder.xml).</item>
+      <item>Der Build erzeugt die Update-XML mit Prüfsumme automatisch.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.17</version>
+    <change>
+      <item>Neue Vorlagen „Video (datenschutzfreundlich)“ und „Karte / Anfahrt“: - Video spielt YouTube über youtube-nocookie.com ab, Vimeo mit „Do not track“, oder eine eigene MP4/WebM-Datei. - Karte nutzt Google Maps oder OpenStreetMap, mit Adresskarte und Routen-Link.</item>
+      <item>Externe Inhalte laden erst nach Klick. „Immer laden“ lässt sich je Anbieter einschalten und widerrufen.</item>
+      <item>Neuer Feldtyp Videodatei.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.16</version>
+    <change>
+      <item>Neue Vorlage „Bild mit Karte (Slider)“: - großes Bild mit überlappender Textkarte, Kartenfarben frei wählbar; - Animation, Pfeile, Punkte, Wischen und Autoplay.</item>
+      <item>Termine: „Vergangene Termine ausblenden“ gilt auch im Monatskalender.</item>
+      <item>Neuer Feldtyp Farbe.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.15</version>
+    <change>
+      <item>Neue Vorlage „Termine“: Liste, Karten oder Monatskalender mit Datum, Uhrzeit, Ort, Art, Bild und Button.</item>
+      <item>Vergangene Termine werden automatisch ausgeblendet.</item>
+      <item>Neue Feldtypen Datum und Uhrzeit.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.14</version>
+    <change>
+      <item>Reiter „Astroid-Widgets“ im Einfügen-Dialog vorerst ausgeblendet. Vorhandene Widgets bleiben bearbeitbar.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.13</version>
+    <change>
+      <item>Korrekturen an der Oberfläche: - Hintergrundtyp „Ohne Hintergrund“; - Werkzeug- und Pfadleiste brechen nicht mehr um; - breitere Auswahlfelder; - Farbknopf im dunklen Modus sichtbar.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.12</version>
+    <change>
+      <item>Korrekturen an der Oberfläche: - Hintergrundtyp „Ohne Hintergrund“; - Werkzeug- und Pfadleiste brechen nicht mehr um; - breitere Auswahlfelder; - Farbknopf im dunklen Modus sichtbar.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.2</version>
+    <change>
+      <item>Joomla-Module ohne gespeicherte Einstellungen lassen sich einfügen und duplizieren.</item>
+      <item>Astroid-Layout-Module ohne Layoutdatei werden ausgeblendet.</item>
+      <item>Verwerfen entfernt auch Sperrdateien gelöschter Module.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.1</version>
+    <change>
+      <item>Vorschau auf lokalen Servern (localhost, *.test, *.local, private IPs) wieder vollständig gestaltet.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.23.0</version>
+    <change>
+      <item>Neuer Reiter „Joomla-Module“: vorhandene Module als unabhängige Kopie nur für die aktuelle Seite einfügen.</item>
+      <item>Duplizieren auch für Module ohne eigenen Textinhalt.</item>
+    </change>
+  </changelog>
+  <changelog>
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.22.8</version>
+    <change>
+      <item>Sicherheits- und Kompatibilitätsprüfung für Joomla 5 und 6: - abgesicherter Vorschau-Schlüssel; - robustere Fehlerbehandlung und schnellere Frontend-Ausgabe; - moderne Cache-API; - Installationsprüfung und Installation per Kommandozeile.</item>
+    </change>
+  </changelog>
+</changelogs>

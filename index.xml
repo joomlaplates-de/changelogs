@@ -166,4 +166,7 @@
   <view id="templates_tp_drive" name="Drive" type="template" version="2.9" file="Templates/tp_drive.xml">
     <product id="tp_drive"/>
   </view>
+  <view id="components_jp_pagebuilder" name="JP PageBuilder" type="package" version="0.24.3" file="Components/jp-pagebuilder.xml">
+    <product id="pkg_jppagebuilder"/>
+  </view>
 </changelogIndex>

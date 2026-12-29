@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+ <update>
+  <name>JP PageBuilder</name>
+  <description>JP PageBuilder für Joomla und Astroid: visuelle Bearbeitung, Vorlagen und gemeinsame Entwürfe.</description>
+  <element>pkg_jppagebuilder</element>
+  <type>package</type>
+  <client>site</client>
+  <version>0.24.3</version>
+  <infourl title="JP PageBuilder">https://www.joomlaplates.de/login.html?folder=Pagebuilder</infourl>
+  <changelogurl>https://raw.githubusercontent.com/joomlaplates-de/changelogs/main/Components/jp-pagebuilder.xml</changelogurl>
+  <maintainer>Joomlaplates</maintainer>
+  <maintainerurl>https://www.joomlaplates.de</maintainerurl>
+  <targetplatform name="joomla" version="(5|6)\..*"/>
+  <php_minimum>8.1</php_minimum>
+ </update>
+</updates>
