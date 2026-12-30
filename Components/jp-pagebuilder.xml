@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<changelogs id="pkg_jppagebuilder" name="JP PageBuilder" currentVersion="0.24.3" viewId="components_jp_pagebuilder" viewName="JP PageBuilder">
+<changelogs id="pkg_jppagebuilder" name="JP PageBuilder" currentVersion="0.24.5" viewId="components_jp_pagebuilder" viewName="JP PageBuilder">
+  <changelog date="2026-12-30">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.5</version>
+    <fix>
+      <item>Fixed “There is no active transaction” when inserting templates or modules and duplicating modules or sections with Joomla’s PDO MySQL driver on MySQL and MariaDB.</item>
+    </fix>
+  </changelog>
+  <changelog date="2026-12-29">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.4</version>
+    <change>
+      <item>Added the JoomlaPlates security policy and private vulnerability reporting instructions.</item>
+      <item>Version notifications now use the central JoomlaPlates feed. Updates are still installed manually.</item>
+    </change>
+  </changelog>
   <changelog date="2026-12-29">
     <element>pkg_jppagebuilder</element>
     <type>package</type>
