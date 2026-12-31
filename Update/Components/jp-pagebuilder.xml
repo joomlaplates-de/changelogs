@@ -6,7 +6,7 @@
   <element>pkg_jppagebuilder</element>
   <type>package</type>
   <client>site</client>
-  <version>0.24.5</version>
+  <version>0.24.6</version>
   <infourl title="JP PageBuilder">https://www.joomlaplates.de/login.html?folder=Pagebuilder</infourl>
   <changelogurl>https://raw.githubusercontent.com/joomlaplates-de/changelogs/main/Components/jp-pagebuilder.xml</changelogurl>
   <maintainer>Joomlaplates</maintainer>

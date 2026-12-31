@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<changelogs id="pkg_jppagebuilder" name="JP PageBuilder" currentVersion="0.24.5" viewId="components_jp_pagebuilder" viewName="JP PageBuilder">
+<changelogs id="pkg_jppagebuilder" name="JP PageBuilder" currentVersion="0.24.6" viewId="components_jp_pagebuilder" viewName="JP PageBuilder">
+  <changelog date="2026-12-31">
+    <element>pkg_jppagebuilder</element>
+    <type>package</type>
+    <version>0.24.6</version>
+    <change>
+      <item>Fixed website previews when Joomla URL rewriting removes index.php.</item>
+      <item>Added a read-only preview for new Astroid styles with bundled template defaults. No layout module or section is required.</item>
+      <item>Improved preview diagnostics for redirects, access restrictions, server errors, oversized pages and missing plugin headers. The backup dialog now waits for the preview to start.</item>
+    </change>
+  </changelog>
   <changelog date="2026-12-30">
     <element>pkg_jppagebuilder</element>
     <type>package</type>
