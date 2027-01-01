@@ -54,9 +54,14 @@ Changelog-Dateien:
 
 Die Produktmanifeste verwenden die direkten Raw-Adressen dieser XML-Dateien.
 Die Feeds enthalten Versionsinformationen und Links zur jeweiligen Historie.
-Kostenpflichtige Pakete werden weiterhin im Kundenkonto heruntergeladen und
-manuell installiert. Die Downloadadresse `/zip/` führt bewusst zur entsprechenden
-Hinweisseite. Produkt-ZIPs sind nicht Teil dieses öffentlichen Repositorys.
+Für unterstützte Templates, UIkit-Module und das UIkit-Plugin können Kunden
+mit einem passenden Abo auf joomlaplates.de die Updates in Joomla 5 und 6
+über [JoomlaPlates Updates](https://github.com/joomlaplates-de/jp-updates) installieren.
+Das Portal prüft die Berechtigung vor dem Download. Die Produkt-ZIPs bleiben privat.
+
+Der manuelle Download über das jeweilige Kundenkonto bleibt möglich.
+[Anleitung auf JoomlaPlates.de](https://www.joomlaplates.de/joomla-updates) ·
+[Instructions on JoomlaPlates.com](https://www.joomlaplates.com/joomla-updates)
 
 Der [JP PageBuilder](Components/jp-pagebuilder.xml) prüft seine [Versionsinformation](Update/Components/jp-pagebuilder.xml) selbst. Ältere Installationen erhalten weiterhin Hinweise über die bisherige Adresse. Das Installationspaket bleibt im Kundenbereich.
 

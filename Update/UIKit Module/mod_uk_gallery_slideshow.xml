@@ -6,16 +6,18 @@
     <type>module</type>
     <version>2.8</version>
     <security>0</security>
-    <infourl title="JP Youtube Slideshow">https://www.joomlaplates.de</infourl>
+    <infourl title="JoomlaPlates Updates">https://www.joomlaplates.de/joomla-updates</infourl>
+    <description>Mit verbundenem Download-Key direkt in Joomla aktualisieren. Ohne Key die ZIP-Datei im Kundenkonto herunterladen und manuell installieren. English instructions: https://www.joomlaplates.com/joomla-updates</description>
     <downloads>
-      <downloadurl type="full" format="zip">https://www.joomlaplates.de/zip/</downloadurl>
+      <downloadurl type="full" format="zip">https://www.joomlaplates.de/index.php?option=com_jpdownloads&amp;task=update.download&amp;format=raw&amp;product=mod_uk_gallery_slideshow&amp;version=2.8</downloadurl>
     </downloads>
+    <sha256>c3dc6143230d1e6d9a68fe09ee6b24d224081829fb70c9360dd9e9cabad54e6d</sha256>
     <tags>
       <tag>stable</tag>
     </tags>
     <maintainer>Joomlaplates</maintainer>
     <maintainerurl>https://www.joomlaplates.de/uikit3-extensions.html</maintainerurl>
-    <targetplatform name="joomla" version="(4.)|(5.)|(6.)"/>
+    <targetplatform name="joomla" version="^[56][.]"/>
     <client>0</client>
     <changelogurl>https://raw.githubusercontent.com/joomlaplates-de/changelogs/main/UIKit%20Module/mod_uk_gallery_slideshow.xml</changelogurl>
   </update>
